@@ -4,7 +4,7 @@
     {
       "id": "claude-code",
       "displayName": "Claude Code",
-      "latestVersion": "0.3.330+runtime.3.5cedf6cd",
+      "latestVersion": "0.3.330+runtime.3.b0cf4bce",
       "releases": [
         {
           "version": "0.3.239+runtime.2",
@@ -1138,6 +1138,39 @@
               "size": 179039798
             }
           ]
+        },
+        {
+          "version": "0.3.330+runtime.3.b0cf4bce",
+          "assets": [
+            {
+              "platform": "darwin",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/claude-code-0.3.330+runtime.3.b0cf4bce-darwin-arm64-2482d76e589e7dcaa63758bd31409b1d9ac9815606c841a38490251b316ac78a.tar.gz",
+              "sha256": "2482d76e589e7dcaa63758bd31409b1d9ac9815606c841a38490251b316ac78a",
+              "size": 165039731
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/claude-code-0.3.330+runtime.3.b0cf4bce-linux-arm64-ed0ab4d6623d1791cf067d54ed6ef2a98d93aee21aa5573f867e42e718257801.tar.gz",
+              "sha256": "ed0ab4d6623d1791cf067d54ed6ef2a98d93aee21aa5573f867e42e718257801",
+              "size": 176987099
+            },
+            {
+              "platform": "linux",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/claude-code-0.3.330+runtime.3.b0cf4bce-linux-x64-a7f7fa7f5fe7e5314412620aae2e2924cc752dd325547c9ef9d936588cbaee37.tar.gz",
+              "sha256": "a7f7fa7f5fe7e5314412620aae2e2924cc752dd325547c9ef9d936588cbaee37",
+              "size": 176165691
+            },
+            {
+              "platform": "win32",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/claude-code-0.3.330+runtime.3.b0cf4bce-win32-x64-58bb4f453656cbc0a7cbd6b618a74d11bf11896cf433978cad75ec64e444b978.tar.gz",
+              "sha256": "58bb4f453656cbc0a7cbd6b618a74d11bf11896cf433978cad75ec64e444b978",
+              "size": 179038813
+            }
+          ]
         }
       ],
       "minimumVersion": "0.3.268+runtime.2.139ee9cc"
@@ -1145,7 +1178,7 @@
     {
       "id": "codex",
       "displayName": "Codex",
-      "latestVersion": "0.171.0+runtime.3.0c28692a",
+      "latestVersion": "0.171.0+runtime.3.da489112",
       "releases": [
         {
           "version": "0.149.0+runtime.2",
@@ -2331,6 +2364,39 @@
               "size": 194223765
             }
           ]
+        },
+        {
+          "version": "0.171.0+runtime.3.da489112",
+          "assets": [
+            {
+              "platform": "darwin",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/codex-0.171.0+runtime.3.da489112-darwin-arm64-f4eb2e3c227a3a4088116a151e180321033d0f1c0704b6bf75e59c3418a95c21.tar.gz",
+              "sha256": "f4eb2e3c227a3a4088116a151e180321033d0f1c0704b6bf75e59c3418a95c21",
+              "size": 158416375
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/codex-0.171.0+runtime.3.da489112-linux-arm64-bfb478bf13a38b34e0c70b25125ac417a99b1718051c39f5721b3d0acb7d71ee.tar.gz",
+              "sha256": "bfb478bf13a38b34e0c70b25125ac417a99b1718051c39f5721b3d0acb7d71ee",
+              "size": 177236667
+            },
+            {
+              "platform": "linux",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/codex-0.171.0+runtime.3.da489112-linux-x64-27cc0643667c1f0cd56ff8a0be08166e25602c5e9dbdf5fb6e3e6b08a8855f2b.tar.gz",
+              "sha256": "27cc0643667c1f0cd56ff8a0be08166e25602c5e9dbdf5fb6e3e6b08a8855f2b",
+              "size": 172806496
+            },
+            {
+              "platform": "win32",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/codex-0.171.0+runtime.3.da489112-win32-x64-15ab81fc5d4e42197c9a0910deb8a89e21a449dd81c48f7904a5845fb063d272.tar.gz",
+              "sha256": "15ab81fc5d4e42197c9a0910deb8a89e21a449dd81c48f7904a5845fb063d272",
+              "size": 194225115
+            }
+          ]
         }
       ],
       "minimumVersion": "0.153.0+runtime.2.dfcbeb43"
@@ -2338,7 +2404,7 @@
     {
       "id": "opencode",
       "displayName": "OpenCode",
-      "latestVersion": "1.19.6+runtime.3.6bb52fea",
+      "latestVersion": "1.19.6+runtime.3.d396aac2",
       "releases": [
         {
           "version": "1.18.21+runtime.2",
@@ -3295,13 +3361,46 @@
               "size": 81648763
             }
           ]
+        },
+        {
+          "version": "1.19.6+runtime.3.d396aac2",
+          "assets": [
+            {
+              "platform": "darwin",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/opencode-1.19.6+runtime.3.d396aac2-darwin-arm64-0864399635cf1a78ebf864ddee5002f9ba1c6c9b756478556f221ce49dfb7c9d.tar.gz",
+              "sha256": "0864399635cf1a78ebf864ddee5002f9ba1c6c9b756478556f221ce49dfb7c9d",
+              "size": 66109257
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/opencode-1.19.6+runtime.3.d396aac2-linux-arm64-d09b0e7e9b1717d460157b18ecee4621f5421caf324dc4890fdf94397af05737.tar.gz",
+              "sha256": "d09b0e7e9b1717d460157b18ecee4621f5421caf324dc4890fdf94397af05737",
+              "size": 80708709
+            },
+            {
+              "platform": "linux",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/opencode-1.19.6+runtime.3.d396aac2-linux-x64-cda8fcb443a1c4b79fca6bfbf7028fdad0debf9d7f5b42111eb14d8b2f7602d4.tar.gz",
+              "sha256": "cda8fcb443a1c4b79fca6bfbf7028fdad0debf9d7f5b42111eb14d8b2f7602d4",
+              "size": 80882948
+            },
+            {
+              "platform": "win32",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/opencode-1.19.6+runtime.3.d396aac2-win32-x64-2c02aae31e74984ee14c67745bef7238e8a310450dc0c04cac0bfc8e81277ede.tar.gz",
+              "sha256": "2c02aae31e74984ee14c67745bef7238e8a310450dc0c04cac0bfc8e81277ede",
+              "size": 81652028
+            }
+          ]
         }
       ]
     },
     {
       "id": "cursor",
       "displayName": "Cursor",
-      "latestVersion": "1.5.2+runtime.3.91c11649",
+      "latestVersion": "1.5.2+runtime.3.ad70b98a",
       "releases": [
         {
           "version": "1.0.28+runtime.2",
@@ -4291,6 +4390,39 @@
               "size": 6899323
             }
           ]
+        },
+        {
+          "version": "1.5.2+runtime.3.ad70b98a",
+          "assets": [
+            {
+              "platform": "darwin",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/cursor-1.5.2+runtime.3.ad70b98a-darwin-arm64-3a74d60d9b9cc1ffe39a243309ff1061c23d8bb130c259eee7757d3a2b69bcaf.tar.gz",
+              "sha256": "3a74d60d9b9cc1ffe39a243309ff1061c23d8bb130c259eee7757d3a2b69bcaf",
+              "size": 6579763
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/cursor-1.5.2+runtime.3.ad70b98a-linux-arm64-8b2d78319806da750b5f1a93f05c1837ccdb6dbea6e86163dc4de776c1759612.tar.gz",
+              "sha256": "8b2d78319806da750b5f1a93f05c1837ccdb6dbea6e86163dc4de776c1759612",
+              "size": 8579080
+            },
+            {
+              "platform": "linux",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/cursor-1.5.2+runtime.3.ad70b98a-linux-x64-9a83cdae5fd04b31a3d33fa6cd7914710486cfcb4a4816543b318619db914695.tar.gz",
+              "sha256": "9a83cdae5fd04b31a3d33fa6cd7914710486cfcb4a4816543b318619db914695",
+              "size": 8969116
+            },
+            {
+              "platform": "win32",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/cursor-1.5.2+runtime.3.ad70b98a-win32-x64-8238b6d002ded44095ecdaa3ca85895812ddfccae0ad1d8a370199b884194112.tar.gz",
+              "sha256": "8238b6d002ded44095ecdaa3ca85895812ddfccae0ad1d8a370199b884194112",
+              "size": 6899643
+            }
+          ]
         }
       ],
       "minimumVersion": "1.0.35+runtime.2.c4e91ae4"
@@ -4298,7 +4430,7 @@
     {
       "id": "antigravity",
       "displayName": "Antigravity",
-      "latestVersion": "1.5.15+runtime.3.2a4c8ab3",
+      "latestVersion": "1.5.15+runtime.3.0f0fc9e3",
       "releases": [
         {
           "version": "1.5.15+runtime.3.8c7fce1a",
@@ -4563,13 +4695,46 @@
               "size": 84915220
             }
           ]
+        },
+        {
+          "version": "1.5.15+runtime.3.0f0fc9e3",
+          "assets": [
+            {
+              "platform": "darwin",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/antigravity-1.5.15+runtime.3.0f0fc9e3-darwin-arm64-894ff9792dcc39efb64e1c57e16f91b224a5038cfadb1ab81a46edc1ca7477be.tar.gz",
+              "sha256": "894ff9792dcc39efb64e1c57e16f91b224a5038cfadb1ab81a46edc1ca7477be",
+              "size": 87670603
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/antigravity-1.5.15+runtime.3.0f0fc9e3-linux-arm64-8346a74746f06e96d43311c17e112a113773e2e4791a04937f139f1f38593d90.tar.gz",
+              "sha256": "8346a74746f06e96d43311c17e112a113773e2e4791a04937f139f1f38593d90",
+              "size": 93864047
+            },
+            {
+              "platform": "linux",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/antigravity-1.5.15+runtime.3.0f0fc9e3-linux-x64-fdbf52d5211cd1f37791f79117a9de9d1fd3fa04b82203599bedba6120d836b6.tar.gz",
+              "sha256": "fdbf52d5211cd1f37791f79117a9de9d1fd3fa04b82203599bedba6120d836b6",
+              "size": 102604293
+            },
+            {
+              "platform": "win32",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/antigravity-1.5.15+runtime.3.0f0fc9e3-win32-x64-7992411c832642451fb9292163896dc8d9960c7b17b64beac542bc1fdea367be.tar.gz",
+              "sha256": "7992411c832642451fb9292163896dc8d9960c7b17b64beac542bc1fdea367be",
+              "size": 84915222
+            }
+          ]
         }
       ]
     },
     {
       "id": "muse",
       "displayName": "Muse Code",
-      "latestVersion": "1.4.25+runtime.3.5ac85fa0",
+      "latestVersion": "1.4.25+runtime.3.433d9483",
       "releases": [
         {
           "version": "1.4.25+runtime.3.590ed7eb",
@@ -4832,6 +4997,39 @@
               "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/muse-1.4.25+runtime.3.5ac85fa0-win32-x64-c9b1e88305178010757663553d3e43b8801696e7d8dd96cfcf8c5d1e67f09ef1.tar.gz",
               "sha256": "c9b1e88305178010757663553d3e43b8801696e7d8dd96cfcf8c5d1e67f09ef1",
               "size": 130726993
+            }
+          ]
+        },
+        {
+          "version": "1.4.25+runtime.3.433d9483",
+          "assets": [
+            {
+              "platform": "darwin",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/muse-1.4.25+runtime.3.433d9483-darwin-arm64-970ac9f85e00268bc62caaba12a8c559509dd0ce4a3c2b5383e0dea524d73797.tar.gz",
+              "sha256": "970ac9f85e00268bc62caaba12a8c559509dd0ce4a3c2b5383e0dea524d73797",
+              "size": 189231471
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/muse-1.4.25+runtime.3.433d9483-linux-arm64-cb7ca5be49a8c303a68e2950284ee06029b2369b54ff5863fe55bc8bfa4c0ae9.tar.gz",
+              "sha256": "cb7ca5be49a8c303a68e2950284ee06029b2369b54ff5863fe55bc8bfa4c0ae9",
+              "size": 170759560
+            },
+            {
+              "platform": "linux",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/muse-1.4.25+runtime.3.433d9483-linux-x64-a09bc84d5cf54b881e876a1f2dfd0e5966894fd60b9ddf43cb68dc0475efb506.tar.gz",
+              "sha256": "a09bc84d5cf54b881e876a1f2dfd0e5966894fd60b9ddf43cb68dc0475efb506",
+              "size": 176768023
+            },
+            {
+              "platform": "win32",
+              "arch": "x64",
+              "url": "https://github.com/longwaverun/longwave-releases/releases/download/harnesses/muse-1.4.25+runtime.3.433d9483-win32-x64-4a3bca14c42252d7542c8138f410835e414249f5fd58eb66937331a5a2020624.tar.gz",
+              "sha256": "4a3bca14c42252d7542c8138f410835e414249f5fd58eb66937331a5a2020624",
+              "size": 130727245
             }
           ]
         }
