@@ -3,6 +3,14 @@
   "builds": [
     {
       "platform": "darwin-arm64",
+      "version": "0.1.1798232437",
+      "protocol": 1,
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798232437-darwin-arm64.gz",
+      "sha256": "f74edb2d0041ee4678e9e36fd0536f65a17a0856d094a7ad2b964fe6704a840c",
+      "size": 29334352
+    },
+    {
+      "platform": "darwin-arm64",
       "version": "0.1.1798206044",
       "protocol": 1,
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798206044-darwin-arm64.gz",
@@ -16,14 +24,6 @@
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798141021-darwin-arm64.gz",
       "sha256": "d6f487df4b86ec66f56a660807f4ffb8526a1f83b3284047acf8ae1b9ad13925",
       "size": 29277546
-    },
-    {
-      "platform": "darwin-arm64",
-      "version": "0.1.1798059121",
-      "protocol": 1,
-      "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798059121-darwin-arm64.gz",
-      "sha256": "f40c1eff40731a4fe08d492e38f6e25ab528018abf0ec38a8ff76285ecc2bea8",
-      "size": 29499249
     },
     {
       "platform": "linux-x64",
