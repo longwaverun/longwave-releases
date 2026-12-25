@@ -51,6 +51,14 @@
     },
     {
       "platform": "win32-x64",
+      "version": "0.1.1798141021",
+      "protocol": 1,
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798141021-win32-x64.gz",
+      "sha256": "4d225a75506cade93b49508214eeb932a5463152d87bb6745ac646cf8c56307d",
+      "size": 32769674
+    },
+    {
+      "platform": "win32-x64",
       "version": "0.1.1798059121",
       "protocol": 1,
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798059121-win32-x64.gz",
