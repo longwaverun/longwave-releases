@@ -27,6 +27,14 @@
     },
     {
       "platform": "linux-x64",
+      "version": "0.1.1798240032",
+      "protocol": 1,
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798240032-linux-x64.gz",
+      "sha256": "11cf7d59a0b182c0c4b259ef13a51fd8cbd6ff427e4f938e377fd2788ae35228",
+      "size": 32655590
+    },
+    {
+      "platform": "linux-x64",
       "version": "0.1.1798236505",
       "protocol": 1,
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798236505-linux-x64.gz",
@@ -40,14 +48,6 @@
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798206044-linux-x64.gz",
       "sha256": "11cf7d59a0b182c0c4b259ef13a51fd8cbd6ff427e4f938e377fd2788ae35228",
       "size": 32655590
-    },
-    {
-      "platform": "linux-x64",
-      "version": "0.1.1798141021",
-      "protocol": 1,
-      "url": "https://github.com/longwaverun/longwave-releases/releases/download/video-engine/longwave-video-engine-0.1.1798141021-linux-x64.gz",
-      "sha256": "2f5892af6dc2024672bd1de247037eb03e5f706afc2fa72b1dc0b3eadddadf8b",
-      "size": 32579923
     },
     {
       "platform": "win32-x64",
