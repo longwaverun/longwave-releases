@@ -3,12 +3,30 @@
   "releases": [
     {
       "id": "longwave.docs",
+      "version": 1798580662,
+      "host": 1,
+      "commit": "c58fea29440b0c1ad8f38405700fd175d160b628",
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.docs-1798580662-cba0bd5907aa.tar.gz",
+      "sha256": "1b2434a8bb487478fa3a9286765e11dc4bd67cc518688b404926d2a96a1faaad",
+      "content": "cba0bd5907aac099e999a0766e2a60e71037eb4fbfffe2b17682e6b1803382d6"
+    },
+    {
+      "id": "longwave.docs",
       "version": 1798532293,
       "host": 1,
       "commit": "32fe46769da6dbafdf2369739f10282c910089b0",
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.docs-1798532293-39748de8ef11.tar.gz",
       "sha256": "7b94c07c2c6a84930a9279d20bf4c5b80079561e5964471a467efb144b297023",
       "content": "39748de8ef11bdd1f7f8d193a6921794e73297cee6855729d45df165303122bb"
+    },
+    {
+      "id": "longwave.hardware",
+      "version": 1798580662,
+      "host": 1,
+      "commit": "c58fea29440b0c1ad8f38405700fd175d160b628",
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.hardware-1798580662-7cdeb427e9a1.tar.gz",
+      "sha256": "eb0ad6804a29bf75c9deca4016232f3b533c429a5a04a92e823a200bd0be7bbd",
+      "content": "7cdeb427e9a1985c6adc12d8e88783dfccfe9848c4b5c415f4b219e1ae81fbfd"
     },
     {
       "id": "longwave.hardware",
@@ -21,12 +39,30 @@
     },
     {
       "id": "longwave.motion",
+      "version": 1798580662,
+      "host": 1,
+      "commit": "c58fea29440b0c1ad8f38405700fd175d160b628",
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.motion-1798580662-f8ae1a63a3f4.tar.gz",
+      "sha256": "7de8fb4d1751e09bc773e778140aa1624e2071ce711ee9e9bdd76c86750ebf1d",
+      "content": "f8ae1a63a3f408089ce967a328654359064ade6eb32d7e60a530b0bd9b6a37ca"
+    },
+    {
+      "id": "longwave.motion",
       "version": 1798532293,
       "host": 1,
       "commit": "32fe46769da6dbafdf2369739f10282c910089b0",
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.motion-1798532293-63cd3758405e.tar.gz",
       "sha256": "aec9dac766f56395d18b0d1e6f1f0a007410a905f3505bc022c8154c16665733",
       "content": "63cd3758405efdffdb4c407afe83e0088c80e7bb6888b737429fe4ca44d25adb"
+    },
+    {
+      "id": "longwave.sheets",
+      "version": 1798580662,
+      "host": 1,
+      "commit": "c58fea29440b0c1ad8f38405700fd175d160b628",
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.sheets-1798580662-2e8ae6fb0e46.tar.gz",
+      "sha256": "7040b519d6b4101d00ed22eac797b4966cb047a1dd5a2d7f2f006e2357b3ef67",
+      "content": "2e8ae6fb0e466a822c6468e9a170fab9ca75a4470a8e742d9173ac0acf61e083"
     },
     {
       "id": "longwave.sheets",
@@ -39,12 +75,30 @@
     },
     {
       "id": "longwave.slides",
+      "version": 1798580662,
+      "host": 1,
+      "commit": "c58fea29440b0c1ad8f38405700fd175d160b628",
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.slides-1798580662-37e51ba5b20a.tar.gz",
+      "sha256": "6d3e0d3e7549d035c6af1e83ec9a3ee92922117d0c85060ebc285f7d47af2a0d",
+      "content": "37e51ba5b20a0e7ac94b0df65f9b5f9dea6619ece24e50bcc9cfecd3bf0a87ac"
+    },
+    {
+      "id": "longwave.slides",
       "version": 1798532293,
       "host": 1,
       "commit": "32fe46769da6dbafdf2369739f10282c910089b0",
       "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.slides-1798532293-660c1bf59043.tar.gz",
       "sha256": "0c440effab1dd95464a507832556aa72302c18ed76a7c0d59170e39cb9f9ab8b",
       "content": "660c1bf59043a8814a784c54ac01b8c3da2380b7c6333c8a39908665c0769076"
+    },
+    {
+      "id": "longwave.ui-design-canvas",
+      "version": 1798580662,
+      "host": 1,
+      "commit": "c58fea29440b0c1ad8f38405700fd175d160b628",
+      "url": "https://github.com/longwaverun/longwave-releases/releases/download/work-areas/longwave.ui-design-canvas-1798580662-c412eaa0d150.tar.gz",
+      "sha256": "e11872c8fdc7209b003c5cfdd3c20c3722b4de28973474161da7602d626b8229",
+      "content": "c412eaa0d150185928491b1a0a72af34fc723c868394437a55fcef46301d605e"
     },
     {
       "id": "longwave.ui-design-canvas",
